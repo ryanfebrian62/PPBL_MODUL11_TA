@@ -7,9 +7,9 @@ import '../main.dart';
 class ProfilPage extends StatelessWidget {
   const ProfilPage({super.key});
 
-  static const String nama = 'Nama Mahasiswa';
-  static const String nim = '1234567890';
-  static const String kelas = 'Kelas A';
+  static const String nama = 'M.Ryan Febrian';
+  static const String nim = '707012400120';
+  static const String kelas = 'D4SIKC4805';
 
   @override
   Widget build(BuildContext context) {
