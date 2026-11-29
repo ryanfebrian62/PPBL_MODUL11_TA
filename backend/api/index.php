@@ -15,4 +15,10 @@ foreach (['/tmp/storage/framework/views', '/tmp/storage/framework/cache', '/tmp/
     }
 }
 
+// Entry point fisik ada di /api/index.php. Tanpa baris di bawah, Laravel
+// menganggap "/api" sebagai base path sehingga /api/catatan terbaca /catatan.
+$_SERVER['SCRIPT_NAME'] = '/index.php';
+$_SERVER['PHP_SELF'] = '/index.php';
+$_SERVER['SCRIPT_FILENAME'] = __DIR__.'/../public/index.php';
+
 require __DIR__.'/../public/index.php';
