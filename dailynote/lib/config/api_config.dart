@@ -1,14 +1,14 @@
 /// Konfigurasi URL RESTful API Laravel yang sudah di-deploy di Vercel.
 ///
 /// GANTI nilai default di bawah dengan URL deployment Vercel Anda sendiri,
-/// contoh: https://dailynote-nim.vercel.app/api
+/// contoh: https://ppbl-modul-11-ta.vercel.app/api
 ///
 /// Bisa juga di-override saat menjalankan aplikasi:
 /// flutter run --dart-define=API_BASE_URL=https://xxx.vercel.app/api
 class ApiConfig {
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'https://dailynote-nim.vercel.app/api',
+    defaultValue: 'https://ppbl-modul-11-ta.vercel.app/api',
   );
 
   static const String catatan = '$baseUrl/catatan';
